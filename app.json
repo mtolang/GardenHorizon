@@ -31,7 +31,7 @@
       [
         "expo-splash-screen",
         {
-          "image": "./assets/images/garden cal log.png",
+          "image": "./assets/images/garden-cal-log.png",
           "imageWidth": 200,
           "resizeMode": "contain",
           "backgroundColor": "#f0faf0",
