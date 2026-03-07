@@ -34,7 +34,7 @@ export default function RootLayout() {
         <Animated.View style={[st.overlay, { opacity: fadeAnim }]}>
           <Image
             // eslint-disable-next-line @typescript-eslint/no-require-imports
-            source={require('../assets/images/garden cal log.png')}
+            source={require('../assets/garden-cal-log.png')}
             style={st.logo}
             resizeMode="contain"
           />
